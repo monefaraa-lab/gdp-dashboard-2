@@ -1,4 +1,4 @@
-# :earth_americas: GDP dashboard template
+app.py et requirements.txt : GDP dashboard template
 
 A simple Streamlit app showing the GDP of different countries in the world.
 
